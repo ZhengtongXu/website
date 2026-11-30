@@ -149,7 +149,7 @@
 
           <table id="papers-table" class="show-selected-mode" width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
 
-
+            <!-- Keep Contact-Grounded Policy first and insert new papers below it. -->
             <tr class="paper-row selected-paper">
               <td width="40%" valign="top" align="center">
               <video playsinline autoplay loop muted src="images/cgp_teaser_small.mp4" alt="sym" width="90%" style="padding-top:0px;padding-bottom:0px;border-radius:15px;"></video>
@@ -191,6 +191,41 @@
                   <a href="#" onclick="toggleBibtex(event, 'cgp'); return false;">Close</a>
                 </div>
 
+              </td>
+            </tr>
+
+            <tr class="paper-row">
+              <td width="40%" valign="top" align="center">
+                <figure style="width:90%; margin:0 auto;">
+                  <video playsinline autoplay loop muted src="images/atomic-policy-crossword.mp4" aria-label="Robot spelling MARS with letter cubes" style="width:100%; border-radius:15px; display:block;"></video>
+                  <figcaption style="font-size:13px; color:var(--muted); margin-top:4px; text-align:left;"><strong>Prompt:</strong> Rearrange the letter cubes to spell the word written on the whiteboard. Place cubes in the numbered tiles on the table.</figcaption>
+                </figure>
+              </td>
+              <td width="60%" valign="top">
+                <p>
+                  <span class="papertitle">Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning</span>
+                  <br>
+                  Kaidi Zhang*, Pengyuan Guo*, <strong>Zhengtong Xu*</strong>, Caiyi Zhang, Huayi Gou, Guanlin Huang, Aaron Lim, Anas Rafei, Yu She
+                  <br>
+                  <em>Under Review, 2026</em>
+                </p>
+                <a href="https://aaronzkd.github.io/atomic-policy/">website</a> /
+                <a href="https://arxiv.org/abs/2611.32813">arXiv</a> /
+                <a href="https://aaronzkd.github.io/atomic-policy/#video">video</a> /
+                <a href="#" onclick="toggleBibtex(event, 'atomic-policy'); return false;">bibtex</a>
+
+                <div id="atomic-policy" style="display:none; position:absolute; background-color:var(--popup-bg); color:var(--text); border:1px solid var(--border); padding:10px; width:400px; z-index:100; border-radius:15px; overflow:auto; word-wrap:break-word;">
+                  <button onclick="copyBibtex(event, 'atomic-policy-content')" style="float:right; margin-bottom:5px;">Copy</button>
+                  <pre id="atomic-policy-content" style="margin:0;">
+                    @article{zhang2026atomic,
+                          title={Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning},
+                          author={Zhang, Kaidi and Guo, Pengyuan and Xu, Zhengtong and Zhang, Caiyi and Gou, Huayi and Huang, Guanlin and Lim, Aaron and Rafei, Anas and She, Yu},
+                          journal={arXiv preprint arXiv:2611.32813},
+                          year={2026}
+                    }
+                  </pre>
+                  <a href="#" onclick="toggleBibtex(event, 'atomic-policy'); return false;">Close</a>
+                </div>
               </td>
             </tr>
 
